@@ -1,0 +1,8 @@
+Django
+edupage-api
+python-dotenv
+whitenoise
+django-cors-headers
+gunicorn
+Pillow
+requests

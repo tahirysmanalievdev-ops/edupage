@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Dashboard</title>
+    {% load static %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'dashboard/css/style.css' %}">
+</head>
+<body>
+    <div class="app">
+
+        <header class="header">
+            <div class="header-inner">
+                <div class="header-left">
+                    <span class="logo-dot"></span>
+                    <h1 class="app-title">Dashboard</h1>
+                </div>
+                <button id="refreshBtn" class="btn-refresh" aria-label="Refresh data">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.65 2.35A8 8 0 1 0 15 8h-2a6 6 0 1 1-1.06-3.4L10 7h5V2l-1.35.35Z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <div id="loadingSpinner" class="loading-state hidden">
+            <div class="loader-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <div id="errorAlert" class="error-bar hidden">
+            <span class="error-pill">!</span>
+            <p id="errorMessage"></p>
+            <button class="btn-close" aria-label="Close">×</button>
+        </div>
+
+        <main class="main-content">
+
+            <section class="section">
+                <div class="section-label">
+                    <span class="section-icon">schedule</span>
+                    Schedule
+                </div>
+                <div id="timetableContainer" class="section-body">
+                    <p class="placeholder">Loading…</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-label">
+                    <span class="section-icon">homework</span>
+                    Homework
+                </div>
+                <div id="homeworkContainer" class="section-body">
+                    <p class="placeholder">Loading…</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-label">
+                    <span class="section-icon">grades</span>
+                    Grades
+                </div>
+                <div id="gradesContainer" class="section-body">
+                    <p class="placeholder">Loading…</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <span id="lastUpdated">—</span>
+        </footer>
+
+    </div>
+    <script src="{% static 'dashboard/js/app.js' %}"></script>
+</body>
+</html>
