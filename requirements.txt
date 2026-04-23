@@ -1,8 +1,16 @@
-Django
-edupage-api
-python-dotenv
-whitenoise
-django-cors-headers
-gunicorn
-Pillow
-requests
+asgiref==3.11.1
+certifi==2026.2.25
+charset-normalizer==3.4.7
+Django==6.0.4
+django-cors-headers==4.9.0
+-e git+https://github.com/EdupageAPI/edupage-api.git@0ddbd7ea5d55ca496263cc5ffe2e7c8a6c1c9b74#egg=edupage_api
+gunicorn==25.3.0
+idna==3.12
+packaging==26.1
+pillow==12.2.0
+python-dotenv==1.2.2
+requests==2.33.1
+setuptools==82.0.1
+sqlparse==0.5.5
+urllib3==2.6.3
+whitenoise==6.12.0
